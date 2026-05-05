@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viva Event Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a class="nav-brand" href="#" onclick="event.preventDefault(); Router.go('home')">
+      <div class="logo-dot">V</div>
+      Viva Event Planner
+    </a>
+    <div class="nav-right" id="nav-content"></div>
+  </nav>
+
+  <!-- APP SHELL -->
+  <main id="app">
+    <div class="empty-state">
+      <div class="empty-icon">⏳</div>
+      <p>Loading…</p>
+    </div>
+  </main>
+
+  <!-- LIBRARIES (local copies, no CDN dependency) -->
+  <script src="js/lib/docx.iife.js"></script>
+  <script src="js/lib/FileSaver.min.js"></script>
+
+  <!-- APP MODULES -->
+  <script src="js/storage.js"></script>
+  <script src="js/kpi-engine.js"></script>
+  <script src="js/threshold-engine.js"></script>
+  <script src="js/word-export.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
